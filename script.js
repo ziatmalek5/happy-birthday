@@ -11,7 +11,7 @@
     herName: 'Her Name',            // <- her name, shown on the cover, letter and notes
     myName: 'Your Name',            // <- your name, shown on the letter signature
     birthday: { day: 20, month: 12, year: 2003 },
-    music: 'assets/music/birthday-song.mp3',
+    music: 'birthday-song.mp3',
     musicVolume: 0.55,
     turnMs: 950,                    // keep in sync with --turn in style.css
   };

@@ -27,8 +27,8 @@
   --ease: cubic-bezier(.22, .8, .24, 1);
   --turn: 950ms;
   --shadow-soft: 0 12px 28px rgba(90, 22, 39, .18);
-  --tex-paper: url("assets/textures/paper.svg");
-  --tex-floral: url("assets/textures/floral-pink.svg");
+  --tex-paper: url("paper.svg");
+  --tex-floral: url("floral-pink.svg");
 }
 
 *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
